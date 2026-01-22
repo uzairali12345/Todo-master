@@ -1,0 +1,59 @@
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    120deg,
+    var(--bg-1),
+    var(--bg-2),
+    var(--bg-3),
+    var(--bg-4)
+  );
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+  
+  background-image: url("bg.jpg"); 
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.app {
+  width: 100%;
+  max-width: 520px;
+  padding: 30px;
+  text-align: center;
+  color: #000000;
+
+
+  background: linear-gradient(135deg, #1ce909, #7fc53e, #09e9de , #4a4d4c);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 25px 60px rgba(148, 10, 10, 0.35);
+}
+button {
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #3d2929;
+
+  background: linear-gradient(135deg, #ece13ec5, #e64848);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(82, 47, 47, 0.45);
+}
+
